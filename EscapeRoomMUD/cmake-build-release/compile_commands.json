@@ -1,0 +1,32 @@
+[
+{
+  "directory": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/cmake-build-release",
+  "command": "D:\\IDE\\CLion\\bin\\mingw\\bin\\g++.exe -ID:/User/Desktop/程序设计基础实践/EscapeRoomMUD/src -O3 -DNDEBUG -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\EscapeRoomMUD.dir\\src\\Game.cpp.obj -c D:\\User\\Desktop\\程序设计基础实践\\EscapeRoomMUD\\src\\Game.cpp",
+  "file": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/src/Game.cpp",
+  "output": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/cmake-build-release/CMakeFiles/EscapeRoomMUD.dir/src/Game.cpp.obj"
+},
+{
+  "directory": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/cmake-build-release",
+  "command": "D:\\IDE\\CLion\\bin\\mingw\\bin\\g++.exe -ID:/User/Desktop/程序设计基础实践/EscapeRoomMUD/src -O3 -DNDEBUG -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\EscapeRoomMUD.dir\\src\\Item.cpp.obj -c D:\\User\\Desktop\\程序设计基础实践\\EscapeRoomMUD\\src\\Item.cpp",
+  "file": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/src/Item.cpp",
+  "output": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/cmake-build-release/CMakeFiles/EscapeRoomMUD.dir/src/Item.cpp.obj"
+},
+{
+  "directory": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/cmake-build-release",
+  "command": "D:\\IDE\\CLion\\bin\\mingw\\bin\\g++.exe -ID:/User/Desktop/程序设计基础实践/EscapeRoomMUD/src -O3 -DNDEBUG -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\EscapeRoomMUD.dir\\src\\Player.cpp.obj -c D:\\User\\Desktop\\程序设计基础实践\\EscapeRoomMUD\\src\\Player.cpp",
+  "file": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/src/Player.cpp",
+  "output": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/cmake-build-release/CMakeFiles/EscapeRoomMUD.dir/src/Player.cpp.obj"
+},
+{
+  "directory": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/cmake-build-release",
+  "command": "D:\\IDE\\CLion\\bin\\mingw\\bin\\g++.exe -ID:/User/Desktop/程序设计基础实践/EscapeRoomMUD/src -O3 -DNDEBUG -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\EscapeRoomMUD.dir\\src\\Room.cpp.obj -c D:\\User\\Desktop\\程序设计基础实践\\EscapeRoomMUD\\src\\Room.cpp",
+  "file": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/src/Room.cpp",
+  "output": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/cmake-build-release/CMakeFiles/EscapeRoomMUD.dir/src/Room.cpp.obj"
+},
+{
+  "directory": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/cmake-build-release",
+  "command": "D:\\IDE\\CLion\\bin\\mingw\\bin\\g++.exe -ID:/User/Desktop/程序设计基础实践/EscapeRoomMUD/src -O3 -DNDEBUG -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\EscapeRoomMUD.dir\\src\\main.cpp.obj -c D:\\User\\Desktop\\程序设计基础实践\\EscapeRoomMUD\\src\\main.cpp",
+  "file": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/src/main.cpp",
+  "output": "D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/cmake-build-release/CMakeFiles/EscapeRoomMUD.dir/src/main.cpp.obj"
+}
+]

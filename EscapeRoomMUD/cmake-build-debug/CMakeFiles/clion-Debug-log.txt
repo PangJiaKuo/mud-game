@@ -1,0 +1,4 @@
+D:\IDE\CLion\bin\cmake\win\x64\bin\cmake.exe -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=D:/IDE/CLion/bin/ninja/win/x64/ninja.exe -G Ninja -S D:\User\Desktop\程序设计基础实践\EscapeRoomMUD -B D:\User\Desktop\程序设计基础实践\EscapeRoomMUD\cmake-build-debug
+-- Configuring done (0.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/User/Desktop/程序设计基础实践/EscapeRoomMUD/cmake-build-debug

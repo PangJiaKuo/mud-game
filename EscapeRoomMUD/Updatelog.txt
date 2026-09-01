@@ -1,0 +1,34 @@
+# Update Log
+
+## V1 — EscapeRoomMUD
+
+### Core Gameplay Release
+
+* 完成 MUD 密室逃脱游戏的基础框架。
+* 建立 `Game`、`Room`、`Player`、`Item`、`Recipe` 等核心类。
+* 实现基础房间地图与移动系统。
+* 加入 HP、Sanity 等玩家状态机制。
+* 实现物品拾取、使用、组合与消耗系统。
+* 加入钥匙、线索、消耗品、工具等基础物品类型。
+* 完成排水、炼金、钟楼、圣坛等核心谜题。
+* 实现基础游戏胜利与逃脱流程。
+* 加入基础存档与读档功能。
+* 建立基本 MUD 命令系统，包括 `look`、`go`、`take`、`use`、`combine`、`inspect`、`save`、`load` 等。
+
+> **版本定位：** 完成核心游戏机制，使项目从基础框架发展为可完整游玩的 MUD 密室逃脱原型。
+
+---
+
+# Version Progression
+
+## V1 — Make It Work
+
+**核心游戏原型**
+
+* 基础 MUD 框架
+* 房间与地图
+* 玩家状态
+* 物品系统
+* 合成系统
+* 核心谜题
+* 基础存档
